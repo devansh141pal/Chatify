@@ -1,13 +1,15 @@
 # Chatify
 
-Chatify is a full-stack real-time chat application for creating conversations and communicating with others.
+Chatify is a full-stack real-time chat application that allows users to create conversations and communicate with others through a responsive web interface.
 
-## Features
+## Current Progress
 
-- Real-time messaging
-- User authentication
-- Chat and conversation management
-- Responsive user interface
+The following functionality has been implemented:
+
+- User authentication and account access
+- Real-time message exchange between users
+- Creation and management of chats and conversations
+- Responsive interface for desktop and mobile devices
 
 ## Getting Started
 
@@ -15,7 +17,8 @@ Chatify is a full-stack real-time chat application for creating conversations an
 
 - Node.js
 - npm
-- A configured database and environment variables
+- A configured database
+- Application, database, and authentication environment variables
 
 ### Installation
 
@@ -26,15 +29,23 @@ npm run dev
 
 ## Environment Variables
 
-Create an environment file and configure the required application, database, and authentication values.
+Create the required environment file for the application and configure:
 
-## Scripts
+- Database connection details
+- Authentication secrets and credentials
+- Any client/server URLs required by the application
+
+## Available Scripts
 
 ```bash
 npm run dev
 npm run build
 npm run start
 ```
+
+## Project Status
+
+The core chat experience is in place. Authentication, conversations, messaging, and responsive UI work are available, with further improvements and features planned.
 
 ## License
 
