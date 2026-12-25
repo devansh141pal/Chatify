@@ -2,44 +2,63 @@
 
 # Chatify
 
-Chatify is a full-stack real-time chat application that allows users to create conversations and communicate with others through a responsive web interface.
+Chatify is a full-stack, real-time chat application for creating conversations and exchanging messages through a responsive web interface.
 
-## Current Progress
+## Features
 
-The core application is built and functional. The following features have been completed:
+- User registration, sign-in, and authenticated sessions
+- Real-time, one-to-one messaging
+- Conversation creation and management
+- Text message sending and receiving
+- Responsive layouts for desktop and mobile devices
 
-- User registration and sign-in with authentication
-- Account access and authenticated sessions
-- Real-time one-to-one messaging
-- Creating, opening, and managing conversations
-- Sending and receiving text messages
-- Responsive user interface for desktop and mobile devices
+## Tech Stack
 
-The main chat workflow is in place, from account access and conversation creation to live message exchange.
+- Frontend: JavaScript web application
+- Backend: Node.js
+- Database: Configured database service
+- Authentication: Session or token-based authentication
 
 ## Getting Started
 
 ### Prerequisites
 
-- Node.js
+- Node.js 18 or later
 - npm
 - A configured database
-- Application, database, and authentication environment variables
+- Required application and authentication credentials
 
 ### Installation
 
-```bash
-npm install
-npm run dev
-```
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   cd Chatify
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Create an environment file and configure the variables listed below.
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
 
 ## Environment Variables
 
-Create the required environment file for the application and configure:
+Create the environment file required by the application and configure:
 
-- Database connection details
+- `DATABASE_URL` — database connection string
 - Authentication secrets and credentials
-- Any client/server URLs required by the application
+- Application, client, and server URLs
+- Any additional environment variables required by the selected services
 
 ## Available Scripts
 
@@ -51,7 +70,11 @@ npm run start
 
 ## Project Status
 
-The core chat experience is in place. Authentication, conversations, messaging, and responsive UI work are available, with further improvements and features planned.
+The core chat workflow is complete and functional: users can create accounts, sign in, create conversations, and exchange messages in real time.
+
+## Contributing
+
+Contributions are welcome. Please open an issue to discuss major changes before submitting a pull request.
 
 ## License
 

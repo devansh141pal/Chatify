@@ -72,4 +72,18 @@ const loginUser = async (req, res) => {
     
 }
 
-module.exports = { registerUser, loginUser }
+const logoutUser = async (req, res) => {
+    
+    const token = req.cookies.token
+
+    if(!token) {
+        return res.status(401).json({ message: "Unauthorized" })
+    }
+
+    res.clearCookie('token')
+
+    res.status(200).json({ message: "User logged out successfully" })
+    
+}
+
+module.exports = { registerUser, loginUser, logoutUser }

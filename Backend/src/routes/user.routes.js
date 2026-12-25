@@ -9,5 +9,7 @@ router.post('/register', validationMiddleware.registerValidationRules, authContr
 
 router.post('/login', validationMiddleware.loginValidationRules, authController.loginUser)
 
+router.post('/logout', authController.logoutUser)
+
 
 module.exports = router
