@@ -36,4 +36,34 @@ const registerUser = async (req, res) => {
     
 }
 
-module.exports = { registerUser }
+const loginUser = async (req, res) => {
+
+    const { email, password } = req.body
+
+    const user = await userModel.findOne({ email })
+
+    if(!user){
+        return res.status(404).json({ message: "User is not registered" })
+    }
+
+    const isPasswordCorrect = await bcrypt.compare(password, user.password)
+
+    if(!isPasswordCorrect) {
+        return res.status(401).json({ message: "Invalid Password" })
+    }
+
+    const token = jwt.sign({
+        id: user._id,
+        email: user.email
+    }, process.env.JWT_SECRET)
+
+    res.cookie('token', token)
+
+    res.status(200).json({
+        message: "Login Successful",
+        user
+    })
+    
+}
+
+module.exports = { registerUser, loginUser }

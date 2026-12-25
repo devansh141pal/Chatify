@@ -43,4 +43,25 @@ const registerValidationRules = [
     
 ]
 
-module.exports = { registerValidationRules }
+const loginValidationRules = [
+
+    body('email')
+        .notEmpty()
+        .withMessage("Email cannot be empty")
+        .isEmail()
+        .withMessage("Invalid Email")
+        .normalizeEmail(),
+
+    body('password')
+        .notEmpty()
+        .withMessage("Password cannot be empty")
+        .isString()
+        .withMessage("Password must be a string")
+        .isLength({ min: 6 })
+        .withMessage("Password must be 6 characters long"),
+    
+        validateResult
+    
+]
+
+module.exports = { registerValidationRules, loginValidationRules }

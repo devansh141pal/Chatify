@@ -7,5 +7,7 @@ const router = express.Router()
 
 router.post('/register', validationMiddleware.registerValidationRules, authController.registerUser)
 
+router.post('/login', validationMiddleware.loginValidationRules, authController.loginUser)
+
 
 module.exports = router
