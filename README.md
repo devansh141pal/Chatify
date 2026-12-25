@@ -6,13 +6,16 @@ Chatify is a full-stack real-time chat application that allows users to create c
 
 ## Current Progress
 
-The core application is functional. The following features are complete:
+The core application is built and functional. The following features have been completed:
 
-- User registration, sign-in, and account access
-- Real-time one-to-one message exchange
-- Chat and conversation creation and management
+- User registration and sign-in with authentication
+- Account access and authenticated sessions
+- Real-time one-to-one messaging
+- Creating, opening, and managing conversations
 - Sending and receiving text messages
 - Responsive user interface for desktop and mobile devices
+
+The main chat workflow is in place, from account access and conversation creation to live message exchange.
 
 ## Getting Started
 

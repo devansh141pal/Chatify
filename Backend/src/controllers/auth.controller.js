@@ -1,6 +1,7 @@
 const userModel = require('../models/user.model.js')
 const bcrypt = require('bcryptjs')
 const jwt = require('jsonwebtoken')
+const { sendWelcomeEmail } = require('../emails/emailHandler.js')
 
 const registerUser = async (req, res) => {
 
@@ -28,6 +29,11 @@ const registerUser = async (req, res) => {
 
 
     res.cookie('token', token)
+
+    try{
+        await sendWelcomeEmail(user.email, user.fullname, process.env.CLIENT_URL)
+    }
+    catch(err) {}
 
     res.status(201).json({
         message: "User registered successfully",
